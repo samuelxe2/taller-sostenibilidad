@@ -39,7 +39,7 @@ taller sostenibilidad/
 │   └── taller_green_code/
 │       ├── __init__.py
 │       ├── modulo1_algoritmos.py    # Complejidad algoritmica
-│       ├── modulo2_cache.py         # Cache y memoizacion
+│       ├── modulo2_cache.py         # Cache y memorizacion
 │       ├── modulo3_estructuras.py   # Estructuras de datos
 │       ├── modulo4_carbon.py        # Carbon awareness
 │       └── modulo5_sci.py           # Medicion SCI real
@@ -95,7 +95,7 @@ top_10 = top_k_verde(logs, 10)  # Heap implementado manualmente
 
 ---
 
-## Modulo 2: Cache, memoizacion y computacion lazy
+## Modulo 2: Cache, memorizacion y computacion lazy
 
 **Contexto**: motor de recomendaciones con 50k usuarios activos, 18 kWh/hora. El 73% de calculos son repetidos.
 
